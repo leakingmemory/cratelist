@@ -3254,7 +3254,7 @@ limitations under the License.
 ================================================================================
 
 ================================================================================
-flate2@1.1.9: MIT OR Apache-2.0 (LICENSE-MIT)
+flate2@1.1.11: MIT OR Apache-2.0 (LICENSE-MIT)
 --------------------------------------------------------------------------------
 Copyright (c) 2014-2026 Alex Crichton
 
@@ -3284,7 +3284,7 @@ DEALINGS IN THE SOFTWARE.
 ================================================================================
 
 ================================================================================
-flate2@1.1.9: MIT OR Apache-2.0 (LICENSE-APACHE)
+flate2@1.1.11: MIT OR Apache-2.0 (LICENSE-APACHE)
 --------------------------------------------------------------------------------
 Apache License
                         Version 2.0, January 2004
@@ -4700,7 +4700,7 @@ For more information, please refer to <http://unlicense.org/>
 ================================================================================
 
 ================================================================================
-miniz_oxide@0.8.9: MIT OR Zlib OR Apache-2.0 (LICENSE)
+miniz_oxide@0.9.1: MIT OR Zlib OR Apache-2.0 (LICENSE)
 --------------------------------------------------------------------------------
 MIT License
 
@@ -4730,7 +4730,7 @@ SOFTWARE.
 ================================================================================
 
 ================================================================================
-miniz_oxide@0.8.9: MIT OR Zlib OR Apache-2.0 (LICENSE-MIT.md)
+miniz_oxide@0.9.1: MIT OR Zlib OR Apache-2.0 (LICENSE-MIT.md)
 --------------------------------------------------------------------------------
 MIT License
 
@@ -4759,7 +4759,7 @@ SOFTWARE.
 ================================================================================
 
 ================================================================================
-miniz_oxide@0.8.9: MIT OR Zlib OR Apache-2.0 (LICENSE-APACHE.md)
+miniz_oxide@0.9.1: MIT OR Zlib OR Apache-2.0 (LICENSE-APACHE.md)
 --------------------------------------------------------------------------------
 Apache License
                            Version 2.0, January 2004
@@ -4940,7 +4940,7 @@ Apache License
 ================================================================================
 
 ================================================================================
-miniz_oxide@0.8.9: MIT OR Zlib OR Apache-2.0 (LICENSE-ZLIB.md)
+miniz_oxide@0.9.1: MIT OR Zlib OR Apache-2.0 (LICENSE-ZLIB.md)
 --------------------------------------------------------------------------------
 Copyright 2013-2014 RAD Game Tools and Valve Software
 Copyright 2010-2014 Rich Geldreich and Tenacious Software LLC
@@ -8969,6 +8969,30 @@ NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE
 LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
 OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+================================================================================
+
+================================================================================
+zlib-rs@0.6.8: Zlib (LICENSE)
+--------------------------------------------------------------------------------
+(C) 2024 Trifecta Tech Foundation 
+
+This software is provided 'as-is', without any express or implied
+warranty. In no event will the authors be held liable for any damages
+arising from the use of this software.
+
+Permission is granted to anyone to use this software for any purpose,
+including commercial applications, and to alter it and redistribute it
+freely, subject to the following restrictions:
+
+1. The origin of this software must not be misrepresented; you must not
+   claim that you wrote the original software. If you use this software
+   in a product, an acknowledgment in the product documentation would be
+   appreciated but is not required.
+
+2. Altered source versions must be plainly marked as such, and must not be
+   misrepresented as being the original software.
+
+3. This notice may not be removed or altered from any source distribution.
 ================================================================================
 
 ================================================================================
