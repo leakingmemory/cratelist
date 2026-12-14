@@ -379,14 +379,14 @@
   {
     "type": "archive",
     "archive-type": "tar-gzip",
-    "url": "https://static.crates.io/crates/serde_spanned/serde_spanned-1.1.1.crate",
-    "sha256": "6662b5879511e06e8999a8a235d848113e942c9124f211511b16466ee2995f26",
-    "dest": "cargo/vendor/serde_spanned-1.1.1"
+    "url": "https://static.crates.io/crates/serde_spanned/serde_spanned-1.1.3.crate",
+    "sha256": "9c187e0a369471c550af028cba56d4f4fa2a489ad28151ae95a4d340a2a8b782",
+    "dest": "cargo/vendor/serde_spanned-1.1.3"
   },
   {
     "type": "inline",
-    "contents": "{\"package\": \"6662b5879511e06e8999a8a235d848113e942c9124f211511b16466ee2995f26\", \"files\": {}}",
-    "dest": "cargo/vendor/serde_spanned-1.1.1",
+    "contents": "{\"package\": \"9c187e0a369471c550af028cba56d4f4fa2a489ad28151ae95a4d340a2a8b782\", \"files\": {}}",
+    "dest": "cargo/vendor/serde_spanned-1.1.3",
     "dest-filename": ".cargo-checksum.json"
   },
   {
@@ -444,53 +444,53 @@
   {
     "type": "archive",
     "archive-type": "tar-gzip",
-    "url": "https://static.crates.io/crates/toml/toml-1.1.2+spec-1.1.0.crate",
-    "sha256": "81f3d15e84cbcd896376e6730314d59fb5a87f31e4b038454184435cd57defee",
-    "dest": "cargo/vendor/toml-1.1.2+spec-1.1.0"
+    "url": "https://static.crates.io/crates/toml/toml-1.2.3+spec-1.1.0.crate",
+    "sha256": "26b1f26e9485c1fa43ee89fe76e9f3fb9e2e52bb227f8594b4d687496b83d073",
+    "dest": "cargo/vendor/toml-1.2.3+spec-1.1.0"
   },
   {
     "type": "inline",
-    "contents": "{\"package\": \"81f3d15e84cbcd896376e6730314d59fb5a87f31e4b038454184435cd57defee\", \"files\": {}}",
-    "dest": "cargo/vendor/toml-1.1.2+spec-1.1.0",
+    "contents": "{\"package\": \"26b1f26e9485c1fa43ee89fe76e9f3fb9e2e52bb227f8594b4d687496b83d073\", \"files\": {}}",
+    "dest": "cargo/vendor/toml-1.2.3+spec-1.1.0",
     "dest-filename": ".cargo-checksum.json"
   },
   {
     "type": "archive",
     "archive-type": "tar-gzip",
-    "url": "https://static.crates.io/crates/toml_datetime/toml_datetime-1.1.1+spec-1.1.0.crate",
-    "sha256": "3165f65f62e28e0115a00b2ebdd37eb6f3b641855f9d636d3cd4103767159ad7",
-    "dest": "cargo/vendor/toml_datetime-1.1.1+spec-1.1.0"
+    "url": "https://static.crates.io/crates/toml_datetime/toml_datetime-1.1.3+spec-1.1.0.crate",
+    "sha256": "173f25c883cd2176a2d8212155638c0a60d484a9d84546d270866f40f56b6e49",
+    "dest": "cargo/vendor/toml_datetime-1.1.3+spec-1.1.0"
   },
   {
     "type": "inline",
-    "contents": "{\"package\": \"3165f65f62e28e0115a00b2ebdd37eb6f3b641855f9d636d3cd4103767159ad7\", \"files\": {}}",
-    "dest": "cargo/vendor/toml_datetime-1.1.1+spec-1.1.0",
+    "contents": "{\"package\": \"173f25c883cd2176a2d8212155638c0a60d484a9d84546d270866f40f56b6e49\", \"files\": {}}",
+    "dest": "cargo/vendor/toml_datetime-1.1.3+spec-1.1.0",
     "dest-filename": ".cargo-checksum.json"
   },
   {
     "type": "archive",
     "archive-type": "tar-gzip",
-    "url": "https://static.crates.io/crates/toml_parser/toml_parser-1.1.2+spec-1.1.0.crate",
-    "sha256": "a2abe9b86193656635d2411dc43050282ca48aa31c2451210f4202550afb7526",
-    "dest": "cargo/vendor/toml_parser-1.1.2+spec-1.1.0"
+    "url": "https://static.crates.io/crates/toml_parser/toml_parser-1.1.7+spec-1.1.0.crate",
+    "sha256": "0bb28d6e049a9766c3bd91a8326e6179f5b132dec87906bb97018ef7a2f3431a",
+    "dest": "cargo/vendor/toml_parser-1.1.7+spec-1.1.0"
   },
   {
     "type": "inline",
-    "contents": "{\"package\": \"a2abe9b86193656635d2411dc43050282ca48aa31c2451210f4202550afb7526\", \"files\": {}}",
-    "dest": "cargo/vendor/toml_parser-1.1.2+spec-1.1.0",
+    "contents": "{\"package\": \"0bb28d6e049a9766c3bd91a8326e6179f5b132dec87906bb97018ef7a2f3431a\", \"files\": {}}",
+    "dest": "cargo/vendor/toml_parser-1.1.7+spec-1.1.0",
     "dest-filename": ".cargo-checksum.json"
   },
   {
     "type": "archive",
     "archive-type": "tar-gzip",
-    "url": "https://static.crates.io/crates/toml_writer/toml_writer-1.1.1+spec-1.1.0.crate",
-    "sha256": "756daf9b1013ebe47a8776667b466417e2d4c5679d441c26230efd9ef78692db",
-    "dest": "cargo/vendor/toml_writer-1.1.1+spec-1.1.0"
+    "url": "https://static.crates.io/crates/toml_writer/toml_writer-1.2.0+spec-1.1.0.crate",
+    "sha256": "009dbb7700f11c55ef83aebbe4c0e9cf1f1ac0844bd8d6f00dc38f302026e13a",
+    "dest": "cargo/vendor/toml_writer-1.2.0+spec-1.1.0"
   },
   {
     "type": "inline",
-    "contents": "{\"package\": \"756daf9b1013ebe47a8776667b466417e2d4c5679d441c26230efd9ef78692db\", \"files\": {}}",
-    "dest": "cargo/vendor/toml_writer-1.1.1+spec-1.1.0",
+    "contents": "{\"package\": \"009dbb7700f11c55ef83aebbe4c0e9cf1f1ac0844bd8d6f00dc38f302026e13a\", \"files\": {}}",
+    "dest": "cargo/vendor/toml_writer-1.2.0+spec-1.1.0",
     "dest-filename": ".cargo-checksum.json"
   },
   {
